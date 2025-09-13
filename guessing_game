@@ -1,0 +1,27 @@
+import random 
+def guessing_game():
+while ttrue:
+try:
+limit=int(input("Enter the maximum number for the guessing range:"))
+if limit < 1:
+print("please enter a number greater then zero.")
+coninue
+except ValueError:
+print(f"i have chosen a random number between 1 and {limit}. can you guess it?)
+while True:
+try:
+guess = int(input("Enter your guess:"))
+except ValueError:
+print("invalid input.please enter a number.")
+continue 
+if guess < number_to_guess:
+print("Too low! Try again.")
+elif guess > numder_to_guess:
+print(f"congradulations! {guess} is the correct number")
+break
+play_again = input("would you like to play again? (y/n):").strip().lower()
+if play_again !='y':
+print("Thanks for playing! goodbye.")
+break
+if__name__=="__main__":
+guessing_game()
